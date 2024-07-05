@@ -1,0 +1,2515 @@
+[
+    {
+        "category": "Title",
+        "text": "PROCESO DE COORDINACIÓN DE LAS ENSEÑANZAS PR/CL/001"
+    },
+    {
+        "category": "Title",
+        "text": "B O R R A D O R"
+    },
+    {
+        "category": "Text",
+        "text": "ANX-PR/CL/001-01"
+    },
+    {
+        "category": "Title",
+        "text": "GUÍA DE APRENDIZAJE"
+    },
+    {
+        "category": "Title",
+        "text": "ASIGNATURA"
+    },
+    {
+        "category": "Title",
+        "text": "615000306 - Programacion Orientada A Objetos"
+    },
+    {
+        "category": "Title",
+        "text": "PLAN DE ESTUDIOS"
+    },
+    {
+        "category": "Title",
+        "text": "61CI - Grado En Ingenieria De Computadores"
+    },
+    {
+        "category": "Title",
+        "text": "CURSO ACADÉMICO Y SEMESTRE"
+    },
+    {
+        "category": "Title",
+        "text": "2024/25 - Primer semestre"
+    },
+    {
+        "category": "Title",
+        "text": "E.T.S. de Ingenieria de Sistemas Informaticos"
+    },
+    {
+        "category": "Text",
+        "text": "PR/CL/001PROCESO DE COORDINACIÓN DELAS ENSEÑANZASANX-PR/CL/001-01GUÍA DE APRENDIZAJEE.T.S. de Ingenieria deSistemas Informaticos"
+    },
+    {
+        "category": "Title",
+        "text": "Índice"
+    },
+    {
+        "category": "Title",
+        "text": "B O R R A D O R"
+    },
+    {
+        "category": "Title",
+        "text": "Guía de Aprendizaje"
+    },
+    {
+        "category": "ListItem",
+        "text": "1. Datos descriptivos....................................................................................................................................................1"
+    },
+    {
+        "category": "ListItem",
+        "text": "2. Profesorado.............................................................................................................................................................1"
+    },
+    {
+        "category": "ListItem",
+        "text": "3. Conocimientos previos recomendados.....................................................................................................................2"
+    },
+    {
+        "category": "ListItem",
+        "text": "4. Competencias y resultados de aprendizaje..............................................................................................................2"
+    },
+    {
+        "category": "ListItem",
+        "text": "5. Descripción de la asignatura y temario.....................................................................................................................3"
+    },
+    {
+        "category": "ListItem",
+        "text": "6. Cronograma.............................................................................................................................................................5"
+    },
+    {
+        "category": "ListItem",
+        "text": "7. Actividades y criterios de evaluación........................................................................................................................8"
+    },
+    {
+        "category": "ListItem",
+        "text": "8. Recursos didácticos................................................................................................................................................11"
+    },
+    {
+        "category": "ListItem",
+        "text": "9. Otra información......................................................................................................................................................12"
+    },
+    {
+        "category": "Text",
+        "text": "PR/CL/001PROCESO DE COORDINACIÓN DELAS ENSEÑANZASANX-PR/CL/001-01GUÍA DE APRENDIZAJEE.T.S. de Ingenieria deSistemas Informaticos"
+    },
+    {
+        "category": "Title",
+        "text": "B O R R A D O R"
+    },
+    {
+        "category": "ListItem",
+        "text": "1. Datos descriptivos"
+    },
+    {
+        "category": "Title",
+        "text": "1.1. Datos de la asignatura"
+    },
+    {
+        "category": "Title",
+        "text": "Nombre de la asignatura"
+    },
+    {
+        "category": "Title",
+        "text": "615000306 - Programacion Orientada a Objetos"
+    },
+    {
+        "category": "Title",
+        "text": "No de créditos"
+    },
+    {
+        "category": "Title",
+        "text": "6 ECTS"
+    },
+    {
+        "category": "Title",
+        "text": "Obligatoria"
+    },
+    {
+        "category": "Title",
+        "text": "Carácter"
+    },
+    {
+        "category": "Title",
+        "text": "Segundo curso"
+    },
+    {
+        "category": "Title",
+        "text": "Curso"
+    },
+    {
+        "category": "Title",
+        "text": "Semestre"
+    },
+    {
+        "category": "Title",
+        "text": "Tercer semestre"
+    },
+    {
+        "category": "Title",
+        "text": "Septiembre-Enero"
+    },
+    {
+        "category": "Title",
+        "text": "Período de impartición"
+    },
+    {
+        "category": "Title",
+        "text": "Idioma de impartición"
+    },
+    {
+        "category": "Title",
+        "text": "Castellano"
+    },
+    {
+        "category": "Title",
+        "text": "Titulación"
+    },
+    {
+        "category": "Title",
+        "text": "61CI - Grado en Ingenieria de Computadores"
+    },
+    {
+        "category": "Title",
+        "text": "Centro responsable de la"
+    },
+    {
+        "category": "Title",
+        "text": "61 - Escuela Tecnica Superior De Ingenieria De Sistemas Informaticos"
+    },
+    {
+        "category": "Title",
+        "text": "titulación"
+    },
+    {
+        "category": "Text",
+        "text": "2024-25"
+    },
+    {
+        "category": "Title",
+        "text": "Curso académico"
+    },
+    {
+        "category": "ListItem",
+        "text": "2. Profesorado"
+    },
+    {
+        "category": "Title",
+        "text": "2.1. Profesorado implicado en la docencia"
+    },
+    {
+        "category": "Title",
+        "text": "Nombre"
+    },
+    {
+        "category": "Title",
+        "text": "Despacho"
+    },
+    {
+        "category": "Title",
+        "text": "Correo electrónico"
+    },
+    {
+        "category": "Title",
+        "text": "Horario de tutorías"
+    },
+    {
+        "category": "ListItem",
+        "text": ""
+    },
+    {
+        "category": "Title",
+        "text": "Luis Fernandez Muñoz"
+    },
+    {
+        "category": "EmailAddress",
+        "text": "luis.fernandezm@upm.es"
+    },
+    {
+        "category": "Title",
+        "text": "Sin horario."
+    },
+    {
+        "category": "Title",
+        "text": "Jesus Bernal Bermudez"
+    },
+    {
+        "category": "EmailAddress",
+        "text": "j.bernal@upm.es"
+    },
+    {
+        "category": "Title",
+        "text": "Sin horario."
+    },
+    {
+        "category": "Title",
+        "text": "Joaquin Gayoso Cabada"
+    },
+    {
+        "category": "EmailAddress",
+        "text": "j.gayoso@upm.es"
+    },
+    {
+        "category": "Title",
+        "text": "Sin horario."
+    },
+    {
+        "category": "Title",
+        "text": "Andrea Jesus Cimmino"
+    },
+    {
+        "category": "Title",
+        "text": "Arriaga (Coordinador/a)"
+    },
+    {
+        "category": "Title",
+        "text": "andreajesus.cimmino@upm."
+    },
+    {
+        "category": "Title",
+        "text": "es"
+    },
+    {
+        "category": "Title",
+        "text": "Sin horario."
+    },
+    {
+        "category": "ListItem",
+        "text": "Las horas de tutoría son orientativas y pueden sufrir modificaciones. Se deberá confirmar los horarios de tutorías"
+    },
+    {
+        "category": "Title",
+        "text": "con el profesorado."
+    },
+    {
+        "category": "Footer",
+        "text": "GA_61CI_615000306 1S_2024-25"
+    },
+    {
+        "category": "Footer",
+        "text": "Programacion Orientada A Objetos Grado En Ingenieria De Computadores"
+    },
+    {
+        "category": "Footer",
+        "text": "Página 1 de 13"
+    },
+    {
+        "category": "Text",
+        "text": "PR/CL/001PROCESO DE COORDINACIÓN DELAS ENSEÑANZASANX-PR/CL/001-01GUÍA DE APRENDIZAJEE.T.S. de Ingenieria deSistemas Informaticos"
+    },
+    {
+        "category": "ListItem",
+        "text": "3. Conocimientos previos recomendados"
+    },
+    {
+        "category": "Title",
+        "text": "B O R R A D O R"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "3.1. Asignaturas previas que se recomienda haber cursado:\nFundamentos De Programacion, Taller De Programacion, Estructuras De Datos"
+
+    },
+    {
+        "category": "NarrativeText",
+        "text": "3.2. Otros conocimientos previos recomendados para cursar la asignatura.\nEl plan de estudios Grado en Ingenieria de Computadores no tiene definidos otros conocimientos previos para esta asignatura."
+    },
+    {
+        "category": "ListItem",
+        "text": "4. Competencias y resultados de aprendizaje"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "4.1. Competencias\nCC6 - Conocimiento y aplicación de los procedimientos algorítmicos básicos de las tecnologías informáticas para\ndiseñar soluciones a problemas, analizando la idoneidad y complejidad de los algoritmos propuestos\nCC7 - Conocimiento, diseño y utilización de forma eficiente los tipos y estructuras de datos más adecuados a la\nresolución de un problema.\nCC8 - Capacidad para analizar, diseñar, construir y mantener aplicaciones de forma robusta, segura y eficiente,\neligiendo el paradigma y los lenguajes de programación más adecuados.\nCT1 - Análisis y síntesis: Descomponer la información en unidades más pequeñas separando los componentes\nfundamentales de los no relevantes e identificando las relaciones existentes entre ellos. Síntesis: Combinar\ninformación para construir un todo a partir de las entidades previamente analizadas"
+    },
+    {
+        "category": "Footer",
+        "text": "GA_61CI_615000306 1S_2024-25"
+    },
+    {
+        "category": "Footer",
+        "text": "Programacion Orientada A Objetos Grado En Ingenieria De Computadores"
+    },
+    {
+        "category": "Footer",
+        "text": "Página 2 de 13"
+    },
+    {
+        "category": "Text",
+        "text": "PR/CL/001PROCESO DE COORDINACIÓN DELAS ENSEÑANZASANX-PR/CL/001-01GUÍA DE APRENDIZAJEE.T.S. de Ingenieria deSistemas Informaticos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "4.2. Resultados del aprendizaje"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA70 - Utiliza entornos y herramientas de desarrollo"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA190 - Enumera y distingue relaciones de clases establecidas en un dominio de clases y objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA192 - Utiliza polimorfismo en el desarrollo de aplicaciones orientadas a objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA189 - Define y utilizan clases parametrizadas en el desarrollo de programación orientada a objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA188 - Distingue, utiliza y define relaciones de herencia entre clases en un programa orientado a objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA191 - Distingue los elementos fundamentales de un programa orientado a objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA193 - Distingue y utiliza correctamente las excepciones básicas en un programa orientado a objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA194 - Desarrolla un programa orientado a objetos utilizando las relaciones entre clases que lo configuran"
+    },
+    {
+        "category": "ListItem",
+        "text": "5. Descripción de la asignatura y temario"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "5.1. Descripción de la asignatura"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "La asignatura trata de dotar al alumno de los conocimientos y habilidades necesarias para la creación de"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "programas utilizando los fundamentos y herramientas de la programación orientada a objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "5.2. Temario de la asignatura"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "1. Introducción"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "1.1. Introducción a la programación"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "1.2. Programación declarativa"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "1.3. Diseño del software"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "2. Programación basada en objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "2.1. Definición de clases y objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "2.2. Métodos de Object"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "2.3. Clases enumeradas"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "2.4. Clases de recubrimiento"
+    },
+    {
+        "category": "Footer",
+        "text": "GA_61CI_615000306 1S_2024-25"
+    },
+    {
+        "category": "Footer",
+        "text": "Programacion Orientada A Objetos Grado En Ingenieria De Computadores"
+    },
+    {
+        "category": "Footer",
+        "text": "Página 3 de 13"
+    },
+    {
+        "category": "Text",
+        "text": "PR/CL/001PROCESO DE COORDINACIÓN DELAS ENSEÑANZASANX-PR/CL/001-01GUÍA DE APRENDIZAJEE.T.S. de Ingenieria deSistemas Informaticos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "3. Programación Orientada a Objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "3.1. Relación entre clases"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "3.2. Herencia por extensión"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "3.3. Herencia por implementación"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "3.4. Polimorfismo y sobrecarga"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "4. Diseño Orientado a Objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "4.1. Principios de diseño"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "4.2. Patrones de diseño"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "4.3. Metodologías de diseño"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "5. Programación orientada a objetos avanzada"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "5.1. Programación modular"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "5.2. Programación de Excepciones"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "5.3. Programación parametrizada"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "5.4. Características avanzadas de Java para programación orientada a objetos"
+    },
+    {
+        "category": "Footer",
+        "text": "GA_61CI_615000306 1S_2024-25"
+    },
+    {
+        "category": "Footer",
+        "text": "Programacion Orientada A Objetos Grado En Ingenieria De Computadores"
+    },
+    {
+        "category": "Footer",
+        "text": "Página 4 de 13"
+    },
+    {
+        "category": "Text",
+        "text": "PR/CL/001PROCESO DE COORDINACIÓN DELAS ENSEÑANZASANX-PR/CL/001-01GUÍA DE APRENDIZAJEE.T.S. de Ingenieria deSistemas Informaticos"
+    },
+    {
+        "category": "Title",
+        "text": "B O R R A D O R"
+    },
+    {
+        "category": "ListItem",
+        "text": "6. Cronograma"
+    },
+    {
+        "category": "Title",
+        "text": "6.1. Cronograma de la asignatura *"
+    },
+    {
+        "category": "Title",
+        "text": "Tele-enseñanza"
+    },
+    {
+        "category": "Text",
+        "text": "Actividad tipo 2"
+    },
+    {
+        "category": "Text",
+        "text": "Actividad tipo 1"
+    },
+    {
+        "category": "Title",
+        "text": "Actividades de evaluación"
+    },
+    {
+        "category": "Title",
+        "text": "Sem"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 1"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 1"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Text",
+        "text": "1"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 1"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 1"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 1"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Text",
+        "text": "2"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 1"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 2"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 2"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Text",
+        "text": "3"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 2"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 2"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 2"
+    },
+    {
+        "category": "Title",
+        "text": "Primera defensa de prácticas. NO"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "RECUPERABLE"
+    },
+    {
+        "category": "Title",
+        "text": "EP: Técnica del tipo Examen de Prácticas"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Title",
+        "text": "Evaluación Progresiva"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Text",
+        "text": "4"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 2"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 03:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 3"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 3"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Text",
+        "text": "5"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 3"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 3"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 3"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Text",
+        "text": "6"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 3"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Footer",
+        "text": "GA_61CI_615000306 1S_2024-25"
+    },
+    {
+        "category": "Footer",
+        "text": "Programacion Orientada A Objetos Grado En Ingenieria De Computadores"
+    },
+    {
+        "category": "Footer",
+        "text": "Página 5 de 13"
+    },
+    {
+        "category": "Text",
+        "text": "PR/CL/001PROCESO DE COORDINACIÓN DELAS ENSEÑANZASANX-PR/CL/001-01GUÍA DE APRENDIZAJEE.T.S. de Ingenieria deSistemas Informaticos"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 3"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 3"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Text",
+        "text": "7"
+    },
+    {
+        "category": "Text",
+        "text": "8"
+    },
+    {
+        "category": "Text",
+        "text": "9"
+    },
+    {
+        "category": "Text",
+        "text": "10"
+    },
+    {
+        "category": "Text",
+        "text": "11"
+    },
+    {
+        "category": "Text",
+        "text": "12"
+    },
+    {
+        "category": "Title",
+        "text": "B O R R A D O R"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 3"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 3"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 3"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 3"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Title",
+        "text": "Segunda defensa de prácticas. NO"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 4"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 4"
+    },
+    {
+        "category": "Title",
+        "text": "RECUPERABLE"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Title",
+        "text": "EP: Técnica del tipo Examen de Prácticas"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Title",
+        "text": "Evaluación Progresiva"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 4"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 03:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 4"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 4"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 4"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 4"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 4"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 4"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "Tercera defensa de prácticas. NO"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 5"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 5"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "RECUPERABLE"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "EP: Técnica del tipo Examen de Prácticas"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "Evaluación Progresiva"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 5"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 03:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 5"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 5"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Text",
+        "text": "13"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 5"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 5"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 5.2"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Text",
+        "text": "14"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 5"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Footer",
+        "text": "GA_61CI_615000306 1S_2024-25"
+    },
+    {
+        "category": "Footer",
+        "text": "Programacion Orientada A Objetos Grado En Ingenieria De Computadores"
+    },
+    {
+        "category": "Footer",
+        "text": "Página 6 de 13"
+    },
+    {
+        "category": "   Text",
+        "text": "PR/CL/001PROCESO DE COORDINACIÓN DELAS ENSEÑANZASANX-PR/CL/001-01GUÍA DE APRENDIZAJEE.T.S. de Ingenieria deSistemas Informaticos"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 5"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 5"
+    },
+    {
+        "category": "Title",
+        "text": "Cuarta defensa de prácticas. NO"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 02:00"
+    },
+    {
+        "category": "Title",
+        "text": "RECUPERABLE"
+    },
+    {
+        "category": "Title",
+        "text": "LM: Actividad del tipo Lección Magistral"
+    },
+    {
+        "category": "Title",
+        "text": "PL: Actividad del tipo Prácticas de"
+    },
+    {
+        "category": "Title",
+        "text": "EP: Técnica del tipo Examen de Prácticas"
+    },
+    {
+        "category": "Title",
+        "text": "B O R R A D O R"
+    },
+    {
+        "category": "Title",
+        "text": "Evaluación Progresiva"
+    },
+    {
+        "category": "Title",
+        "text": "Laboratorio"
+    },
+    {
+        "category": "Text",
+        "text": "15"
+    },
+    {
+        "category": "Title",
+        "text": "Tema 5"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 03:00"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 01:00"
+    },
+    {
+        "category": "Title",
+        "text": "PR: Actividad del tipo Clase de Problemas"
+    },
+    {
+        "category": "Text",
+        "text": "16"
+    },
+    {
+        "category": "Title",
+        "text": "Examen de parte teórica"
+    },
+    {
+        "category": "Title",
+        "text": "EX: Técnica del tipo Examen Escrito"
+    },
+    {
+        "category": "Title",
+        "text": "Evaluación Progresiva y Global"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 03:00"
+    },
+    {
+        "category": "Text",
+        "text": "17"
+    },
+    {
+        "category": "Title",
+        "text": "Corrección de la práctica"
+    },
+    {
+        "category": "Text",
+        "text": "OT: Otras técnicas evaluativas"
+    },
+    {
+        "category": "Title",
+        "text": "Evaluación Global"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Title",
+        "text": "Duración: 03:00"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Para el cálculo de los valores totales, se estima que por cada crédito ECTS el alumno dedicará dependiendo del"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "plan de estudios, entre 26 y 27 horas de trabajo presencial y no presencial."
+    },
+    {
+        "category": "Footer",
+        "text": "GA_61CI_615000306 1S_2024-25"
+    },
+    {
+        "category": "Footer",
+        "text": "Programacion Orientada A Objetos Grado En Ingenieria De Computadores"
+    },
+    {
+        "category": "Footer",
+        "text": "Página 7 de 13"
+    },
+    {
+        "category": "Text",
+        "text": "PR/CL/001PROCESO DE COORDINACIÓN DELAS ENSEÑANZASANX-PR/CL/001-01GUÍA DE APRENDIZAJEE.T.S. de Ingenieria deSistemas Informaticos"
+    },
+    {
+        "category": "Title",
+        "text": "B O R R A D O R"
+    },
+    {
+        "category": "ListItem",
+        "text": "7. Actividades y criterios de evaluación"
+    },
+    {
+        "category": "Title",
+        "text": "7.1. Actividades de evaluación de la asignatura"
+    },
+    {
+        "category": "Title",
+        "text": "7.1.1. Evaluación (progresiva)"
+    },
+    {
+        "category": "Text",
+        "text": "Peso en la"
+    },
+    {
+        "category": "Title",
+        "text": "Duración"
+    },
+    {
+        "category": "Title",
+        "text": "Tipo"
+    },
+    {
+        "category": "Title",
+        "text": "Modalidad"
+    },
+    {
+        "category": "Title",
+        "text": "Descripción"
+    },
+    {
+        "category": "Title",
+        "text": "Nota mínima"
+    },
+    {
+        "category": "Title",
+        "text": "Sem."
+    },
+    {
+        "category": "Title",
+        "text": "nota"
+    },
+    {
+        "category": "Title",
+        "text": "EP: Técnica"
+    },
+    {
+        "category": "Title",
+        "text": "del tipo"
+    },
+    {
+        "category": "Title",
+        "text": "Primera defensa de prácticas."
+    },
+    {
+        "category": "Text",
+        "text": "4"
+    },
+    {
+        "category": "Text",
+        "text": "03:00"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Text",
+        "text": "4 / 10"
+    },
+    {
+        "category": "Text",
+        "text": "5%"
+    },
+    {
+        "category": "Text",
+        "text": "Examen de"
+    },
+    {
+        "category": "Title",
+        "text": "NO RECUPERABLE"
+    },
+    {
+        "category": "Title",
+        "text": "Prácticas"
+    },
+    {
+        "category": "Title",
+        "text": "EP: Técnica"
+    },
+    {
+        "category": "Title",
+        "text": "del tipo"
+    },
+    {
+        "category": "Title",
+        "text": "Segunda defensa de prácticas."
+    },
+    {
+        "category": "Text",
+        "text": "9"
+    },
+    {
+        "category": "Text",
+        "text": "03:00"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Text",
+        "text": "15%"
+    },
+    {
+        "category": "Text",
+        "text": "4 / 10"
+    },
+    {
+        "category": "Text",
+        "text": "Examen de"
+    },
+    {
+        "category": "Title",
+        "text": "NO RECUPERABLE"
+    },
+    {
+        "category": "Title",
+        "text": "Prácticas"
+    },
+    {
+        "category": "Title",
+        "text": "EP: Técnica"
+    },
+    {
+        "category": "Title",
+        "text": "del tipo"
+    },
+    {
+        "category": "Title",
+        "text": "Tercera defensa de prácticas."
+    },
+    {
+        "category": "Text",
+        "text": "10%"
+    },
+    {
+        "category": "Text",
+        "text": "12"
+    },
+    {
+        "category": "Text",
+        "text": "03:00"
+    },
+    {
+        "category": "Text",
+        "text": "4 / 10"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Text",
+        "text": "Examen de"
+    },
+    {
+        "category": "Title",
+        "text": "NO RECUPERABLE"
+    },
+    {
+        "category": "Title",
+        "text": "Prácticas"
+    },
+    {
+        "category": "Title",
+        "text": "EP: Técnica"
+    },
+    {
+        "category": "Title",
+        "text": "Cuarta defensa de prácticas."
+    },
+    {
+        "category": "Title",
+        "text": "del tipo"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Text",
+        "text": "4 / 10"
+    },
+    {
+        "category": "Text",
+        "text": "15"
+    },
+    {
+        "category": "Text",
+        "text": "20%"
+    },
+    {
+        "category": "Text",
+        "text": "03:00"
+    },
+    {
+        "category": "Text",
+        "text": "Examen de"
+    },
+    {
+        "category": "Title",
+        "text": "NO RECUPERABLE"
+    },
+    {
+        "category": "Title",
+        "text": "Prácticas"
+    },
+    {
+        "category": "Title",
+        "text": "EX: Técnica"
+    },
+    {
+        "category": "Title",
+        "text": "del tipo"
+    },
+    {
+        "category": "Text",
+        "text": "03:00"
+    },
+    {
+        "category": "Text",
+        "text": "50%"
+    },
+    {
+        "category": "Text",
+        "text": "17"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Title",
+        "text": "Examen de parte teórica"
+    },
+    {
+        "category": "Text",
+        "text": "5 / 10"
+    },
+    {
+        "category": "Title",
+        "text": "Examen"
+    },
+    {
+        "category": "Title",
+        "text": "Escrito"
+    },
+    {
+        "category": "Title",
+        "text": "Competencias"
+    },
+    {
+        "category": "Title",
+        "text": "evaluadas"
+    },
+    {
+        "category": "Title",
+        "text": "CT1"
+    },
+    {
+        "category": "Title",
+        "text": "CC6"
+    },
+    {
+        "category": "Title",
+        "text": "CC7"
+    },
+    {
+        "category": "Title",
+        "text": "CC8"
+    },
+    {
+        "category": "Title",
+        "text": "CT1"
+    },
+    {
+        "category": "Title",
+        "text": "CC6"
+    },
+    {
+        "category": "Title",
+        "text": "CC7"
+    },
+    {
+        "category": "Title",
+        "text": "CC8"
+    },
+    {
+        "category": "Title",
+        "text": "CT1"
+    },
+    {
+        "category": "Title",
+        "text": "CC6"
+    },
+    {
+        "category": "Title",
+        "text": "CC7"
+    },
+    {
+        "category": "Title",
+        "text": "CC8"
+    },
+    {
+        "category": "Title",
+        "text": "CT1"
+    },
+    {
+        "category": "Title",
+        "text": "CC6"
+    },
+    {
+        "category": "Title",
+        "text": "CC7"
+    },
+    {
+        "category": "Title",
+        "text": "CC8"
+    },
+    {
+        "category": "Title",
+        "text": "CC6"
+    },
+    {
+        "category": "Title",
+        "text": "CC7"
+    },
+    {
+        "category": "Title",
+        "text": "7.1.2. Prueba evaluación global"
+    },
+    {
+        "category": "Title",
+        "text": "Sem"
+    },
+    {
+        "category": "Title",
+        "text": "Descripción"
+    },
+    {
+        "category": "Title",
+        "text": "Modalidad"
+    },
+    {
+        "category": "Title",
+        "text": "Tipo"
+    },
+    {
+        "category": "Title",
+        "text": "Duración"
+    },
+    {
+        "category": "Text",
+        "text": "Peso en la"
+    },
+    {
+        "category": "Title",
+        "text": "nota"
+    },
+    {
+        "category": "Title",
+        "text": "Nota mínima"
+    },
+    {
+        "category": "Title",
+        "text": "Competencias"
+    },
+    {
+        "category": "Title",
+        "text": "evaluadas"
+    },
+    {
+        "category": "Title",
+        "text": "EX: Técnica"
+    },
+    {
+        "category": "Text",
+        "text": "17"
+    },
+    {
+        "category": "Title",
+        "text": "Examen de parte teórica"
+    },
+    {
+        "category": "Title",
+        "text": "del tipo"
+    },
+    {
+        "category": "Title",
+        "text": "Examen"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Text",
+        "text": "03:00"
+    },
+    {
+        "category": "Text",
+        "text": "50%"
+    },
+    {
+        "category": "Text",
+        "text": "5 / 10"
+    },
+    {
+        "category": "Title",
+        "text": "CC6"
+    },
+    {
+        "category": "Title",
+        "text": "CC7"
+    },
+    {
+        "category": "Title",
+        "text": "Escrito"
+    },
+    {
+        "category": "Text",
+        "text": "17"
+    },
+    {
+        "category": "Title",
+        "text": "Corrección de la práctica"
+    },
+    {
+        "category": "Title",
+        "text": "OT: Otras"
+    },
+    {
+        "category": "Title",
+        "text": "técnicas"
+    },
+    {
+        "category": "Title",
+        "text": "evaluativas"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Text",
+        "text": "03:00"
+    },
+    {
+        "category": "Text",
+        "text": "50%"
+    },
+    {
+        "category": "Text",
+        "text": "5 / 10"
+    },
+    {
+        "category": "Title",
+        "text": "CT1"
+    },
+    {
+        "category": "Title",
+        "text": "CC6"
+    },
+    {
+        "category": "Title",
+        "text": "CC7"
+    },
+    {
+        "category": "Title",
+        "text": "CC8"
+    },
+    {
+        "category": "Title",
+        "text": "7.1.3. Evaluación convocatoria extraordinaria"
+    },
+    {
+        "category": "Footer",
+        "text": "GA_61CI_615000306 1S_2024-25"
+    },
+    {
+        "category": "Footer",
+        "text": "Programacion Orientada A Objetos Grado En Ingenieria De Computadores"
+    },
+    {
+        "category": "Footer",
+        "text": "Página 8 de 13"
+    },
+    {
+        "category": "Text",
+        "text": "PR/CL/001PROCESO DE COORDINACIÓN DELAS ENSEÑANZASANX-PR/CL/001-01GUÍA DE APRENDIZAJEE.T.S. de Ingenieria deSistemas Informaticos"
+    },
+    {
+        "category": "Title",
+        "text": "Descripción"
+    },
+    {
+        "category": "Title",
+        "text": "Modalidad"
+    },
+    {
+        "category": "Title",
+        "text": "Tipo"
+    },
+    {
+        "category": "Title",
+        "text": "Duración"
+    },
+    {
+        "category": "Text",
+        "text": "Peso en la"
+    },
+    {
+        "category": "Title",
+        "text": "nota"
+    },
+    {
+        "category": "Title",
+        "text": "Nota mínima"
+    },
+    {
+        "category": "Title",
+        "text": "Competencias"
+    },
+    {
+        "category": "Title",
+        "text": "evaluadas"
+    },
+    {
+        "category": "Title",
+        "text": "CT1"
+    },
+    {
+        "category": "Title",
+        "text": "B O R R A D O R"
+    },
+    {
+        "category": "Title",
+        "text": "EX: Técnica del"
+    },
+    {
+        "category": "Title",
+        "text": "CC6"
+    },
+    {
+        "category": "Text",
+        "text": "50%"
+    },
+    {
+        "category": "Text",
+        "text": "5 / 10"
+    },
+    {
+        "category": "Title",
+        "text": "Examen de teoría convocatoria julio"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Text",
+        "text": "03:00"
+    },
+    {
+        "category": "Title",
+        "text": "tipo Examen"
+    },
+    {
+        "category": "Title",
+        "text": "CC7"
+    },
+    {
+        "category": "Title",
+        "text": "Escrito"
+    },
+    {
+        "category": "Title",
+        "text": "CC8"
+    },
+    {
+        "category": "Title",
+        "text": "CT1"
+    },
+    {
+        "category": "Title",
+        "text": "EP: Técnica del"
+    },
+    {
+        "category": "Title",
+        "text": "CC6"
+    },
+    {
+        "category": "Title",
+        "text": "Presencial"
+    },
+    {
+        "category": "Title",
+        "text": "Corrección de Prácticas"
+    },
+    {
+        "category": "Text",
+        "text": "50%"
+    },
+    {
+        "category": "Text",
+        "text": "5 / 10"
+    },
+    {
+        "category": "Title",
+        "text": "tipo Examen de"
+    },
+    {
+        "category": "Text",
+        "text": "03:00"
+    },
+    {
+        "category": "Title",
+        "text": "CC7"
+    },
+    {
+        "category": "Title",
+        "text": "Prácticas"
+    },
+    {
+        "category": "Title",
+        "text": "CC8"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "7.2. Criterios de evaluación"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Evaluación progresiva"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "La nota final será la suma de las notas parciales obtenidas a lo largo del curso"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Para aprobar la asignatura se ha de obtener un mínimo de 5 puntos en total"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Resultados de aprendizaje"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA70 - Utiliza entornos y herramientas de desarrollo"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA188 - Distingue, utiliza y define relaciones de herencia entre clases en un programa orientado a"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA189 - Define y utilizan clases parametrizadas en el desarrollo de programación orientada a"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA190 - Enumera y distingue relaciones de clases establecidas en un dominio de clases y objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA191 - Distingue los elementos fundamentales de un programa orientado a objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA192 - Utiliza polimorfismo en el desarrollo de aplicaciones orientadas a objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA193 - Distingue y utiliza correctamente las excepciones básicas en un programa orientado a"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "objetos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "RA194 - Desarrolla un programa orientado a objetos utilizando las relaciones entre clases que lo"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "configuran"
+    },
+    {
+        "category": "Title",
+        "text": "Nombre de la prueba"
+    },
+    {
+        "category": "Title",
+        "text": "% de la nota final"
+    },
+    {
+        "category": "Title",
+        "text": "Nota mínima para"
+    },
+    {
+        "category": "Title",
+        "text": "la"
+    },
+    {
+        "category": "Title",
+        "text": "Resultados de aprendizaje"
+    },
+    {
+        "category": "Title",
+        "text": "evaluación de la prueba"
+    },
+    {
+        "category": "Title",
+        "text": "Evaluación de prácticas"
+    },
+    {
+        "category": "Text",
+        "text": "50%"
+    },
+    {
+        "category": "Text",
+        "text": "5.0"
+    },
+    {
+        "category": "Title",
+        "text": "Examen de teoría"
+    },
+    {
+        "category": "Text",
+        "text": "50%"
+    },
+    {
+        "category": "Text",
+        "text": "5.0"
+    },
+    {
+        "category": "Footer",
+        "text": "GA_61CI_615000306 1S_2024-25"
+    },
+    {
+        "category": "Footer",
+        "text": "Programacion Orientada A Objetos Grado En Ingenieria De Computadores"
+    },
+    {
+        "category": "Footer",
+        "text": "Página 9 de 13"
+    },
+    {
+        "category": "Text",
+        "text": "PR/CL/001PROCESO DE COORDINACIÓN DELAS ENSEÑANZASANX-PR/CL/001-01GUÍA DE APRENDIZAJEE.T.S. de Ingenieria deSistemas Informaticos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "La evaluación de la nota de prácticas (EP) se obtiene mediante la siguiente fórmula:"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "EP = ED1 * PesoED1 + ED2 * PesoED2 + ED3 * PesoED3 + ED4 * PesoED4"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Donde:"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "EP = Evaluación de prácticas, EDi = Evaluación de Defensa entrega i (1, 2, 3, 4) , PesoEDi = Peso de la prueba de"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Evaluación de Defensa,"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "La nota final de la asignatura se calculará mediante la siguiente fórmula:"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "NF = Evaluación de Prácticas * Peso de Prácticas + Evaluación del Examen de Teoría * Peso del Examen de"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Teoría"
+    },
+    {
+        "category": "Title",
+        "text": "Evaluación global"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Los estudiantes que se presenten mediante la evaluación global tendrán que realizar el examen de teoría y"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "entregar las prácticas de la asignatura"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "La nota final de la asignatura se calculará mediante la siguiente fórmula:"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "NF = Corrección de Prácticas * Peso de Prácticas + Evaluación del Examen de Teoría * Peso del Examen de"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Teoría"
+    },
+    {
+        "category": "Title",
+        "text": "B O R R A D O R"
+    },
+    {
+        "category": "Title",
+        "text": "Evaluación convocatoria Extraordinaria"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Los estudiantes que se presenten mediante a la convocatoria extraordinaria tendrán que realizar el examen de"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "teoría y entregar las prácticas de la asignatura"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "La nota final de la asignatura se calculará mediante la siguiente fórmula:"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "NF = Corrección de Prácticas * Peso de Prácticas + Evaluación del Examen de Teoría * Peso del Examen de"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Teoría"
+    },
+    {
+        "category": "ListItem",
+        "text": "8. Recursos didácticos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "8.1. Recursos didácticos de la asignatura"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "An Introduction to Object - Oriented"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Programming. 3ª Ed. Timothy Budd;"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Core Java 2: Fundamentals V.1 Gary"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Cornell , Cay S. Horstmann;"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Piensa en Java (4ª edición)) Bruce"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Eckel, Prentice Hall 2007;"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Cómo Programar en Java. P.J. Deitel"
+    },
+    {
+        "category": "NarrativeText",
+        "text": ", H.M. Deitel;"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Moodle de la asignatura en la UPM;"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Sala del Centro de Informática y"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Comunicaciones de la ETSISI;"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Software: entorno de desarrollo"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "integrado Eclipse;"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Java 17 for Absolute Beginners:"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Learn the Fundamentals of Java"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Programming;"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "More Java 17: An in-Depth"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Exploration of the Java Language"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "and Its Features;"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Java in a nutshell. David Flanagan"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Benjamin J. Evans. O'Reilly. 2019;"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Java cookbook: problems and"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "solutions for Java developers. Ian F."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Darwin; Ian F Darwin. O'Reilly. 2020.;"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Java : the complete reference."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Herbert Schildt. McGraw-Hill"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Education. 2019."
+    },
+    {
+        "category": "ListItem",
+        "text": "9. Otra información"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "9.1. Otra información sobre la asignatura"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "En esta asignatura se trabaja y evalúa la competencia transversal de análisis y síntesis a través de la práctica."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Los estudiantes realizarán trabajo semanal en las prácticas que será periódicamente evaluado por los profesores"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "de la asignatura."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "En la semana 4 se comenzará la corrección de las prácticas. Entre las semanas 4 y 5 cada grupo tendrá que"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "defender presencialmente su práctica dependiendo de los horarios, números de grupos, y otros factores."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "En la semana 9 se comenzará la segunda corrección de las prácticas. Entre las semanas 9 y 10 cada grupo"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "tendrá que defender presencialmente su práctica dependiendo de los horarios, números de grupos, y otros"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "factores."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "En la semana 12 se comenzará la tercera corrección de las prácticas.Entre las semanas 12 y 13 cada grupo"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "tendrá que defender presencialmente su práctica dependiendo de los horarios, números de grupos, y otros"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "factores."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "En la semana 15 se comenzará la tercera corrección de las prácticas. Entre las semanas 15 y 16 cada grupo"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "tendrá que defender presencialmente su práctica dependiendo de los horarios, números de grupos, y otros"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "factores."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Los estudiantes tendrán que utilizar los medios aportados por la Escuela (Gitlab, Redmine, Moodle, etc) para"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "almacenar de forma centralizada los trabajos de la práctica para que estén disponibles antes de la realización del"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "examen de teoría y para que puedan ser corregidos por los profesores de la asignatura."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "El examen de teoría podrá estar estar basado en el trabajo realizado en la parte práctica de la asignatura por lo"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "que es imprescindible que el estudiante haya realizado esa parte de forma previa al examen escrito y que dicho"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "trabajo esté disponible."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "La asignatura está relacionada con los siguientes Objetivos de Desarrollo Sostenible:"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "ODS-4: Educación de Calidad"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "ODS-8: Trabajo Decente y Crecimiento Económico"
+    },
+    {
+        "category": "Footer",
+        "text": "GA_61CI_615000306 1S_2024-25"
+    },
+    {
+        "category": "Footer",
+        "text": "Programacion Orientada A Objetos Grado En Ingenieria De Computadores"
+    },
+    {
+        "category": "Footer",
+        "text": "Página 13 de 13"
+    }
+]

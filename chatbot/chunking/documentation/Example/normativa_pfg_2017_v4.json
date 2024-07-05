@@ -1,0 +1,474 @@
+[
+    {
+        "category": "Title",
+        "text": "NORMATIVA DEL TRABAJO FIN DE GRADO"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "(Aprobada en la Junta de Escuela de 20 de diciembre de 2017) (Actualizado a 5 de noviembre de 2019)"
+    },
+    {
+        "category": "Title",
+        "text": "CONTENIDO"
+    },
+    {
+        "category": "ListItem",
+        "text": "1. ÁMBITO DE APLICACIÓN ............................................................................................... 2"
+    },
+    {
+        "category": "ListItem",
+        "text": "2. TRIBUNALES .................................................................................................................. 2"
+    },
+    {
+        "category": "ListItem",
+        "text": "3. CARACTERÍSTICAS GENERALES ..................................................................................... 2"
+    },
+    {
+        "category": "ListItem",
+        "text": "4. TIPOS DE TRABAJOS ...................................................................................................... 3"
+    },
+    {
+        "category": "ListItem",
+        "text": "5. PROPUESTAS DE TRABAJOS: TRÁMITES INICIALES ....................................................... 4"
+    },
+    {
+        "category": "ListItem",
+        "text": "6. MATRÍCULA ................................................................................................................... 5"
+    },
+    {
+        "category": "ListItem",
+        "text": "7. LECTURA Y DEFENSA DEL TRABAJO .............................................................................. 6"
+    },
+    {
+        "category": "Text",
+        "text": "7.1. PRESENTACIÓN DEL TRABAJO............................................................................. 6"
+    },
+    {
+        "category": "Title",
+        "text": "7.2. CONSTITUCIÓN DEL TRIBUNAL DE EVALUACIÓN Y CONVOCATORIA PÚBLICA. . 6"
+    },
+    {
+        "category": "Text",
+        "text": "7.3. DEFENSA .............................................................................................................. 7"
+    },
+    {
+        "category": "Text",
+        "text": "7.4. CALIFICACIÓN. ..................................................................................................... 7"
+    },
+    {
+        "category": "Text",
+        "text": "7.5. PUBLICACIÓN ...................................................................................................... 7"
+    },
+    {
+        "category": "ListItem",
+        "text": "8. CONCESIÓN DE MATRICULAS ....................................................................................... 8"
+    },
+    {
+        "category": "ListItem",
+        "text": "9. NORMAS DE ESTILO, EXTENSIÓN Y ESTRUCTURA DEL TFG .......................................... 8"
+    },
+    {
+        "category": "ListItem",
+        "text": "10. TRABAJOS PRESENTADOS EN OTRAS UNIVESIDADES ............................................... 9"
+    },
+    {
+        "category": "Footer",
+        "text": "1"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "El Trabajo Fin de Grado, a partir de ahora TFG, es una asignatura obligatoria de la titulaciones de Grado impartidas en la Escuela Técnica Superior de Ingeniería de Sistemas Informáticos. En ella, el alumno elabora un trabajo en el ámbito de las tecnologías específicas de la Ingeniería Informática, de naturaleza profesional, en el que se sintetizan e integran las competencias adquiridas en las enseñanzas."
+    },
+    {
+        "category": "ListItem",
+        "text": "1. ÁMBITO DE APLICACIÓN"
+    },
+    {
+        "category": "Text",
+        "text": "La presente normativa regula los procedimientos administrativos y académicos para la solicitud, realización, presentación y evaluación de la asignatura “Trabajo Fin de Grado” en las titulaciones de Grado en la Escuela Técnica Superior de Ingeniería de Sistemas Informáticos de la Universidad Politécnica de Madrid."
+    },
+    {
+        "category": "ListItem",
+        "text": "2. TRIBUNALES"
+    },
+    {
+        "category": "Title",
+        "text": "En la asignatura de TFG, actuarán dos tipos de tribunales:"
+    },
+    {
+        "category": "ListItem",
+        "text": "Tribunal de la asignatura: es el responsable de la asignatura TFG en cada titulación de Grado y evaluará aquellos TFG que, a propuesta del tribunal de evaluación, sean candidatos a la mención de Matrícula de Honor (punto 8). Estará compuesto, para cada titulación, por tres profesores del Centro (o personas en quienes deleguen). Los cargos de Presidente, Vocal y Secretario serán asignados por acuerdo entre sus miembros. En caso de conflicto, resolverá la Junta de Escuela."
+    },
+    {
+        "category": "ListItem",
+        "text": "Tribunales de evaluación (punto 7, apartado segundo): son los tribunales"
+    },
+    {
+        "category": "Title",
+        "text": "encargados de la calificación de los TFG tras su lectura y defensa."
+    },
+    {
+        "category": "ListItem",
+        "text": "3. CARACTERÍSTICAS GENERALES"
+    },
+    {
+        "category": "ListItem",
+        "text": "1. El TFG es una asignatura obligatoria de cuarto curso de las titulaciones de Grado en Ingeniería de Computadores, Grado en Ingeniería del Software, Grado en Sistemas de Información y Grado en Tecnologías para la Sociedad de la Información, así como en el doble grado de Ingeniería del Software y Tecnologías y el doble grado de Ingeniería de Computadores y Tecnologías para la Sociedad de la Información. Tiene asignados 12 créditos, lo que supone una carga de trabajo equivalente a unas 312 horas de trabajo del alumno."
+    },
+    {
+        "category": "ListItem",
+        "text": "2. El TFG permitirá al estudiante mostrar de forma integrada los conocimientos recibidos y las competencias adquiridas asociadas a los títulos de Grado."
+    },
+    {
+        "category": "ListItem",
+        "text": "3. El TFG es un trabajo autónomo que puede ser realizado de forma individual o, cuando tenga entidad suficiente, como integrante de un equipo de trabajo de dos o"
+    },
+    {
+        "category": "Footer",
+        "text": "2"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "tres estudiantes, quedando en este último caso la lectura y defensa sujeta a un acto único."
+    },
+    {
+        "category": "ListItem",
+        "text": "4. Los Departamentos podrán ofertar Trabajos Tipo que puedan ser realizados por más de un estudiante."
+    },
+    {
+        "category": "ListItem",
+        "text": "5. El TFG tiene que ser elaborado bajo la supervisión de un docente del título de Grado. El docente, en adelante director-tutor académico, será el responsable de exponer al estudiante las características del TFG, de asistir y orientarlo en su desarrollo, de velar por el cumplimento de los objetivos fijados y formar parte del tribunal que evaluará la lectura y defensa del mismo."
+    },
+    {
+        "category": "ListItem",
+        "text": "6. Un mismo TFG podrá ser codirigido por dos profesores de la ETSISI pertenecientes al mismo o a distintos Departamentos. Ambos profesores y los Departamentos a los que pertenezcan, tendrán asignada a partes iguales la carga docente correspondiente a la dirección del TFG. Al menos uno de ellos formará parte del tribunal de evaluación."
+    },
+    {
+        "category": "ListItem",
+        "text": "7. También podrá ser director cualquier persona ajena a la Universidad, con una titulación universitaria, siempre que sea tutor un docente de la ETSISI. Esta posibilidad será admitida siempre que el director externo sea una persona experta en alguno de los campos científico-tecnológicos que están presentes en la ETSISI."
+    },
+    {
+        "category": "ListItem",
+        "text": "8. El TFG será supervisado por un Departamento. El Departamento responsable de cada trabajo será aquél al que pertenezca el director, tutor o uno de los codirectores. En el caso de codirección entre profesores de distintos Departamentos de la ETSISI, a efectos administrativos, uno de ellos deberá figurar como Departamento responsable, si bien la carga docente será compartida por los dos Departamentos implicados (apartado 6)."
+    },
+    {
+        "category": "ListItem",
+        "text": "4. TIPOS DE TRABAJO S"
+    },
+    {
+        "category": "Text",
+        "text": "Para garantizar una oferta suficiente que haga posible que todos los alumnos puedan cursar esta asignatura, los Trabajos Fin de Grado podrán ser de alguna de las siguientes tipologías:"
+    },
+    {
+        "category": "ListItem",
+        "text": "1. Trabajo tipo A: Los alumnos podrán desarrollar un trabajo entre los ofrecidos semestralmente por los Departamentos, Secciones Departamentales y Unidades Docentes de la Escuela."
+    },
+    {
+        "category": "ListItem",
+        "text": "2. Trabajo tipo B: El alumno podrá desarrollar un trabajo sobre un tema específico de su interés, debiendo contactar directamente con el profesor que pudiera estar interesado para que actúe como su director."
+    },
+    {
+        "category": "ListItem",
+        "text": "3. Trabajo tipo C: son trabajos desarrollados en el marco de uno de los siguientes convenios:"
+    },
+    {
+        "category": "Footer",
+        "text": "3"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "C1) Con empresas, organizaciones u otras universidades españolas (según artículo 83 de la LOU). El director podrá ser (si lo desea) la persona responsable de su dirección en el organismo en el que se desarrolla el trabajo, debiendo ser titulado universitario. Si el director no fuese un profesor de la ETSISI, se nombrará un tutor entre sus docentes, que en su defecto será el Subdirector/a de Relaciones Externas o persona responsable del convenio/programa."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "C2) Internacional dentro de los programas de intercambio que la Escuela Técnica Superior de Ingeniería de Sistemas Informáticos tiene suscritos con otras universidades extranjeras (programa SÓCRATES, etc.). El director será el profesor responsable de la dirección del trabajo en la universidad de destino, y será necesario que un profesor titulado con docencia en la Escuela Técnica Superior de Ingeniería de Sistemas Informáticos realice la función de tutor."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Los alumnos con propuestas concretas de Trabajo Fin de Grado tipo B ó C que no tengan director-tutor, serán enviados a la Subdirección de Ordenación Académica para que les sea asignado uno."
+    },
+    {
+        "category": "ListItem",
+        "text": "5. PROPUESTAS DE TRABAJOS : TRÁMITES INICIALES"
+    },
+    {
+        "category": "ListItem",
+        "text": "1. Las propuestas de los TFG Tipo A. Serán ofertadas semestralmente por los Departamentos:"
+    },
+    {
+        "category": "ListItem",
+        "text": "Primer semestre: en mayo."
+    },
+    {
+        "category": "ListItem",
+        "text": "Segundo semestre: en noviembre."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Las propuestas serán publicadas por los Departamentos y se enviará copia a Subdirección de Ordenación Académica, para que los publique en sus tablones junto con los plazos de solicitud. Asimismo, cada Departamento publicará las normas y procedimientos que utilizará para la asignación de los TFG ofertados."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Los alumnos, vista la oferta, rellenarán un impreso de solicitud disponible en la página web de la Escuela y lo registrarán en la Secretaría de Alumnos. Cada alumno presentará una solicitud única en la que podrá indicar hasta tres TFG por orden de preferencia. La Secretaría de Alumnos enviará a la Secretaría de cada Departamento las solicitudes en que éste figure como primera opción."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Con las solicitudes recibidas, los Departamentos realizarán una selección de alumnos, a los que comunicarán su aceptación para la realización del TFG. El Departamento enviará a Subdirección de Ordenación Académica la relación de los trabajos asignados y de los estudiantes que han quedado sin TFG."
+    },
+    {
+        "category": "Footer",
+        "text": "4"
+    },
+    {
+        "category": "ListItem",
+        "text": "2. Las propuestas de los TFG tipo B. El alumno podrá, en cualquier momento del año, contactar con el profesor de un Departamento de la ETSISI para que, de mutuo acuerdo, le dirija el TFG. Estos alumnos solicitarán al Departamento la realización del TFG en el periodo establecido a tal efecto. Para realizar esta solicitud, deben seguir las instrucciones descritas en el Moodle Trabajos de Fin de Grado TFG-ETSISI (https://moodle.upm.es/)."
+    },
+    {
+        "category": "ListItem",
+        "text": "3. Las propuestas de los TFG Tipo C se tramitarán a través de la Subdirección de Relaciones Externas de la ETSISI, que será la responsable de los mismos. La Subdirección de Relaciones Externas enviará a la Subdirección de Ordenación Académica la relación de los trabajos que han sido leídos en otras universidades. Cada semestre, una vez concluido el periodo de asignación de TFG por parte de los Departamentos o de la Subdirección de Relaciones Externas, para los alumnos que deseen realizar su TFG y no posean ningún trabajo asignado, la Subdirección de Ordenación Académica se encargará de repartir los solicitantes entre todos los Departamentos de la ETSISI. Dicho reparto se realizará semestralmente de modo que el número total de TFG dirigidos desde cada Departamento (incluidos los de tipo A, B, ó C), sea proporcional al número de profesores a tiempo completo que posea. En todos los casos, la asignación se realizará de mutuo acuerdo entre alumno y tutor."
+    },
+    {
+        "category": "ListItem",
+        "text": "6. MATRÍCULA"
+    },
+    {
+        "category": "ListItem",
+        "text": "1. El TFG está regulado por la Normativa de Acceso y Matriculación que cada curso académico aprueba el Consejo de Gobierno para las titulaciones de Grado de la Universidad Politécnica de Madrid (UPM)."
+    },
+    {
+        "category": "ListItem",
+        "text": "2. La matrícula del TFG se llevará a cabo en el periodo de matrícula ordinario de julio y en el periodo extraordinario de matrícula en enero."
+    },
+    {
+        "category": "ListItem",
+        "text": "3. La validez de la matrícula finaliza el último día lectivo del mes de julio. Aquel alumno que no haya defendido su trabajo antes de esa fecha deberá volver a matricularse, aunque la propuesta siga en vigor, abonando el 25% del coste de primera matrícula."
+    },
+    {
+        "category": "ListItem",
+        "text": "4. El alumno podrá leer y defender su trabajo en cualquier momento a lo largo del curso académico en el que haya realizado su matrícula."
+    },
+    {
+        "category": "Footer",
+        "text": "5"
+    },
+    {
+        "category": "ListItem",
+        "text": "7. LECTURA Y DEFENSA DEL TRABAJO"
+    },
+    {
+        "category": "Text",
+        "text": "7.1. PRESENTACIÓN DEL TRABAJO."
+    },
+    {
+        "category": "ListItem",
+        "text": "1. La lectura y defensa de los TFG requiere que el alumno haya superado todas las asignaturas obligatorias que conforman el plan de estudios, salvo los 12 créditos asignados al TFG."
+    },
+    {
+        "category": "ListItem",
+        "text": "2. Antes de la lectura del trabajo, el estudiante subirá al Moodle Trabajos de Fin de Grado TFG-ETSISI (https://moodle.upm.es/), como una tarea a completar, un fichero comprimido en formato zip que incluya la memoria en formato pdf y los anexos que se consideren oportunos. Este fichero no podrá superar los 50 Mbytes. En caso de que se supere este tamaño, se incluirá únicamente la memoria y el tutor podrá almacenar el resto en el repositorio habilitado al efecto (instrucciones) en el CIC. El tutor deberá dar el visto bueno para la lectura, calificando la tarea como “Apto”."
+    },
+    {
+        "category": "ListItem",
+        "text": "3. La memoria deberá ajustarse a lo indicado en el punto 9 de esta normativa."
+    },
+    {
+        "category": "ListItem",
+        "text": "4. El Departamento iniciará los trámites para la constitución del tribunal de evaluación y la lectura y defensa del mismo."
+    },
+    {
+        "category": "Text",
+        "text": "7.2. CONSTITUCIÓN DEL TRIBUNAL DE EVALUACIÓN Y CONVOCATORIA PÚBLICA."
+    },
+    {
+        "category": "Title",
+        "text": "El tribunal de evaluación para cada Trabajo Fin de Grado:"
+    },
+    {
+        "category": "ListItem",
+        "text": "1. Será designado por el Departamento responsable, según normativa interna, salvo que el director del trabajo solicite expresamente que sea Jefatura de Estudios quién lo designe."
+    },
+    {
+        "category": "ListItem",
+        "text": "2. Constará de tres miembros: un Presidente, un Secretario y un Vocal."
+    },
+    {
+        "category": "ListItem",
+        "text": "3. El Departamento convocará públicamente, de acuerdo con todos los miembros del tribunal de evaluación, la lectura y defensa del Trabajo Fin de Grado, que se llevará a cabo en sesión pública. La convocatoria se publicará y se comunicará a la Subdirección de Ordenación Académica, junto con la composición del tribunal de evaluación, con al menos 5 días de antelación. Todos estos procedimientos se realizarán a través de la plataforma Moodle al efecto y los tablones de anuncios de los departamentos."
+    },
+    {
+        "category": "ListItem",
+        "text": "4. La copia electrónica del TFG junto con la composición del tribunal y la convocatoria pública para su lectura y defensa deberán permanecer el Moodle de TFG a disposición de los profesores de la Escuela, un mínimo de 5 días."
+    },
+    {
+        "category": "Footer",
+        "text": "6"
+    },
+    {
+        "category": "Title",
+        "text": "7.3. DEFENSA"
+    },
+    {
+        "category": "ListItem",
+        "text": "1. La lectura y defensa del TFG será realizada por los alumnos de forma presencial. Se deberá anunciar públicamente en los cauces de información pertinentes."
+    },
+    {
+        "category": "ListItem",
+        "text": "2. De manera excepcional, la Comisión de Ordenación Académica podrá aprobar, previa petición formal y motivada del director-tutor del trabajo y siempre que se den las condiciones técnicas, que la defensa se produzca a distancia, de forma virtual."
+    },
+    {
+        "category": "ListItem",
+        "text": "3. Para su evaluación, el alumno o alumnos deberán exponer el trabajo realizado públicamente ante el tribunal de evaluación correspondiente y durante un período no superior a 20 minutos. Tras la exposición, deberán contestar a las cuestiones formuladas por el tribunal, por un tiempo máximo de 20 minutos por alumno. 7.4. CALIFICACIÓN."
+    },
+    {
+        "category": "ListItem",
+        "text": "1. La valoración del trabajo se realizará conjuntamente por los miembros del tribunal atendiendo a la calidad, dificultad del trabajo, presentación escrita y defensa oral."
+    },
+    {
+        "category": "ListItem",
+        "text": "2. Finalizada la defensa del trabajo, el tribunal quedará reunido para calificar el trabajo presentado. La aprobación del TFG requerirá el pronunciamiento favorable de al menos dos miembros del tribunal."
+    },
+    {
+        "category": "ListItem",
+        "text": "3. Atendiendo a lo dispuesto en el punto 4 del artículo 5 del REAL DECRETO 1125/2003, de 5 de septiembre, el resultado obtenido por el alumno en la lectura y defensa de TFG se calificará en una escala numérica de 0 a 10, con expresión de un decimal, a la que podrá añadirse su correspondiente calificación cualitativa: 0-4,9: Suspenso (SS); 5,0-6,9: Aprobado (AP); 7,0-8,9: Notable (NT); 9,0-10: Sobresaliente (SB)."
+    },
+    {
+        "category": "ListItem",
+        "text": "4. El tribunal hará público el resultado de su deliberación. La calificación obtenida por el examinando ha de constar en acta y se entregará en Secretaría de Alumnos."
+    },
+    {
+        "category": "Title",
+        "text": "7.5. PUBLICACIÓN"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Dado que la elaboración del TFG y su originalidad son condiciones indispensables para la superación de la carrera, la Escuela Técnica Superior de Ingeniería de Sistemas Informáticos procederá al depósito del TFG en formato digital en la plataforma institucional Archivo Digital UPM (http://oa.upm.es/) con fines de conservación y archivo institucional, que contiene el producto de la investigación de los miembros de la comunidad universitaria (tesis doctorales, memorias de investigación, artículos, monografías, actas de congresos, etc.). Sin embargo, depósito y publicación son conceptos distintos."
+    },
+    {
+        "category": "Footer",
+        "text": "7"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Los estudiantes que quieran, además, acogerse a la publicación en abierto de sus trabajos deberán cumplimentar y firmar el “Acuerdo para edición y publicación” y entregarlo en la Secretaría del Centro, y la Biblioteca de la UPM se encargará de que el trabajo sea publicado en el Archivo Digital."
+    },
+    {
+        "category": "ListItem",
+        "text": "8. CONCESIÓN DE MATRICULAS"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "El tribunal de evaluación del TFG podrá proponer al tribunal de la asignatura que el trabajo opte a la calificación de Matrícula de Honor. Para ello, deberá elaborar un informe razonado explicando los motivos. La propuesta de matrícula, junto con el informe, se subirá al Moodle de TFG, como una tarea más vinculada al alumno. Las propuestas estarán disponibles para el tribunal de la asignatura a través de dicha plataforma."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "El tribunal de la asignatura decidirá, una vez consideradas la totalidad de las propuestas, la forma en la que serán evaluados los trabajos que opten a la mención de “Matrícula de Honor” (MH). El procedimiento para evaluar todos los trabajos será el mismo. Los criterios de evaluación utilizados deberán hacerse públicos, junto con la resolución del tribunal."
+    },
+    {
+        "category": "NarrativeText",
+        "text": "El tribunal de la asignatura de TFG estará compuesto por tres profesores del Centro, propuestos por los departamentos y secciones departamentales. Asimismo, la Comisión de Ordenación Académica nombrará tres suplentes. Cuando el director de un trabajo forme parte del tribunal de la asignatura, actuará uno de los suplentes en su lugar."
+    },
+    {
+        "category": "Title",
+        "text": "la Comisión de Ordenación Académica, una vez oídos"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Habrá una convocatoria única en el mes de julio, cuya fecha será publicada con antelación al comienzo del curso académico."
+    },
+    {
+        "category": "ListItem",
+        "text": "9. NORMAS DE ESTILO, EXTENSIÓN Y ESTRUCTURA DEL TFG"
+    },
+    {
+        "category": "ListItem",
+        "text": "1. Las memorias estarán escritas en un tamaño y tipo de letra legible, en formato DINA4. Se recomienda que la memoria posea unas 100 páginas de extensión."
+    },
+    {
+        "category": "ListItem",
+        "text": "2. La memoria debe registrar en la carátula el escudo y nombre de la ETSISI, la titulación que está siendo cursada por el alumno, el curso académico, el título del trabajo, el autor del mismo y el nombre del director-tutor o codirectores, según los casos."
+    },
+    {
+        "category": "Footer",
+        "text": "8"
+    },
+    {
+        "category": "ListItem",
+        "text": "4. La memoria constará, entre otros, de índice, resumen del trabajo en castellano e inglés, objetivos, conclusiones y referencias bibliográficas."
+    },
+    {
+        "category": "ListItem",
+        "text": "5. La memoria del trabajo deberá incluir una reflexión sobre los impactos sociales y ambientales del trabajo realizado, así como sobre los aspectos relativos a la responsabilidad ética y profesional que pudieran estar relacionados con el mismo."
+    },
+    {
+        "category": "ListItem",
+        "text": "10. TRABAJOS PRESENTADOS EN OTRAS UNIVESIDADES"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Se aplica la misma normativa que para el resto de trabajos, con las siguientes particularidades:"
+    },
+    {
+        "category": "ListItem",
+        "text": "El estudiante adecuará la memoria del trabajo presentado en la universidad de"
+    },
+    {
+        "category": "Title",
+        "text": "destino al formato de la ETSISI."
+    },
+    {
+        "category": "ListItem",
+        "text": "Una vez presentada la documentación requerida (apartado 7.1) en la Secretaría"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "de Alumnos, ésta será enviada a la Subdirección de Relaciones Externas."
+    },
+    {
+        "category": "ListItem",
+        "text": "Los trabajos, que ya han sido presentados y defendidos en otras universidades, no tendrán que volver a presentarse en nuestro centro. La Subdirección de Relaciones Externas, o en su defecto el responsable de los temas de movilidad, hará constar en acta la calificación obtenida en la universidad de destino y se entregará en Secretaría de Alumnos."
+    },
+    {
+        "category": "ListItem",
+        "text": "Las calificaciones se ajustarán a lo dispuesto en el punto 4 del artículo 5 del"
+    },
+    {
+        "category": "Title",
+        "text": "Real Decreto 1125/2003 de 5 septiembre."
+    },
+    {
+        "category": "ListItem",
+        "text": "Si la Subdirección de Relaciones Externas lo considera apropiado, podrá proponer al tribunal de la asignatura que el trabajo opte a la calificación de Matrícula de Honor."
+    },
+    {
+        "category": "Footer",
+        "text": "9"
+    },
+    {
+        "category": "Title",
+        "text": "INSTRUCCIONES PARA SUBIR ANEXOS AL REPOSITORIO DE TFG"
+    },
+    {
+        "category": "NarrativeText",
+        "text": "Con las credenciales de la escuela (usuario y clave), hay que autentificarse en el servidor:"
+    },
+    {
+        "category": "Title",
+        "text": "https://docs.etsisi.upm.es"
+    },
+    {
+        "category": "Text",
+        "text": "una vez dentro, hay que pinchar en el enlace \"Compartido contigo\" que está en la columna de la izquierda."
+    },
+    {
+        "category": "Text",
+        "text": "Pinchar en el enlace / carpeta \"TFG\", a continuación en la carpeta del curso correspondiente y allí subir el fichero con el formato:"
+    },
+    {
+        "category": "Title",
+        "text": "NumeroMatrícula-ApellidosAlumno-NombreAlumno.zip"
+    },
+    {
+        "category": "Footer",
+        "text": "10"
+    }
+]

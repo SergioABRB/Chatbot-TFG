@@ -1,0 +1,14 @@
+pdfminer.six
+unstructured
+unstructured_client
+pillow
+pillow_heif
+PyMuPDF
+pytesseract
+tika
+beautifulsoup4
+lxml
+nltk
+opencv-python-headless
+pdf2image
+pikepdf

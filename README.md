@@ -10,7 +10,7 @@ Chunking:
 * Place the config file in your etc/config system folder and make sure the path is correct in the get_config_json function in chatbot/common/utils/common_funtions.py
 
 API setup:
-* Modify the config file to set up the variables for your system, including LLM model API key (gpt-4o was used for testing)
+* Modify the config file to set up the variables for your system, including LLM model API key (gpt-4o was used for testing). Feel free to adapt the code to other models.
 * Include a context/purpose and instructions for the agent in the config file on the specified field, or use the example one.
 * Save the file in the etc/config folder on your system, making sure the path is correct in the get_config_json function mentioned earlier.
 * Execute chatbot/api/main.py

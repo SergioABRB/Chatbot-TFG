@@ -78,7 +78,7 @@ def process_file(json_file_path: str, client_open_ai: Any, source_document: str)
         collection.insert_one(chunk_document)
         print("inserted chunk into database ", chunk_document["embeddings"], chunk_document["tokens"])
 
-# output = preprocess_file(r"C:\Users\Sergio\PycharmProjects\TFG\chatbot\chunking\documentation\Source\memoria_grado_computadores_2015_v_9_byn.pdf")
+# output = preprocess_file(r"chatbot\chunking\documentation\Source\memoria_grado_computadores_2015_v_9_byn.pdf")
 client = openai
 client.api_key = get_config_json(Chatbot.OPENAI_API_KEY)
-#process_file(r"C:\Users\Sergio\PycharmProjects\TFG\chatbot\chunking\documentation\Source\GA_61CI_615000306_1S_2024-25.json", client, "POO")
+#process_file(r"chatbot\chunking\documentation\Source\GA_61CI_615000306_1S_2024-25.json", client, "POO")

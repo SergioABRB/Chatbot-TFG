@@ -1,4 +1,4 @@
-First install all dependencies from the 4 requirement files found in the Chatbot folder using the *pip install -r "requirements_[name].txt"* command.
+First, install all dependencies from the 4 requirement files found in the Chatbot folder using the *pip install -r "requirements_[name].txt"* command.
 
 The project is divided in 2 modules, the chunking module and the API module.
 

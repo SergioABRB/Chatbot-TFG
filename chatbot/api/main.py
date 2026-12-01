@@ -5,7 +5,7 @@ from fastapi import FastAPI
 
 from chatbot.api.endpoints import users, chats
 from chatbot.common.utils.common_functions import num_tokens_from_string
-# preprocess.preprocess_file(pdf_file_path = r'C:\Users\Sergio\PycharmProjects\TFG\chatbot\chunking\documentation\Example\normativa_pfg_2017_v4.pdf')
+# preprocess.preprocess_file(pdf_file_path = r'chatbot\chunking\documentation\Example\normativa_pfg_2017_v4.pdf')
 
 app = FastAPI(title="CHATBOT API PARA TFG",
               description="Esto es una API de prueba",

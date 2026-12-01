@@ -6,7 +6,7 @@ Chunking:
 * Place the source file in the Source folder. This is the input context for the Agent. You can see some examples in the Examples folder.
 * In the chunking.py file, change the path to your file. The preprocessing function can also be called from main.py
 * In the Source folder, a json file will be generated. Make sure the relevant information blocks are tagged as "NarrativeText".
-* Make sure to set up a MongoDB database on the config file so the chunks can be uploaded.
+* Make sure to set up a MongoDB API Key and database on the config file so the chunks can be uploaded.
 * Place the config file in your etc/config system folder and make sure the path is correct in the get_config_json function in chatbot/common/utils/common_funtions.py
 
 API setup:

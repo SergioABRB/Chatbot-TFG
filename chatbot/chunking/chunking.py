@@ -37,5 +37,5 @@ def chunk_pdf_file(filename: str) -> str:
 
     return json_filename
 
-#chunk_pdf_file(r"C:\Users\Sergio\PycharmProjects\TFG\chatbot\chunking\documentation\normativa_pfg_2017_v4.pdf")
+#chunk_pdf_file(r"chatbot\chunking\documentation\normativa_pfg_2017_v4.pdf")
 
